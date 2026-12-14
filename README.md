@@ -34,4 +34,4 @@ Web Development and AI Engineer pursuing a B.Tech in CSE (Data Analytics and Mac
 - **Canine Sentiment Analysis Using Deep Learning** — IEEE Xplore (2025), Computer Vision: [https://ieeexplore.ieee.org/document/11448757](https://ieeexplore.ieee.org/document/11448757)
 
 ## Contact
-- Email: [Asifkarim683@gmail.com](mailto:Asifkarim683@gmail.com) | LinkedIn: [https://www.linkedin.com/in/asif-karim-a1b100349/](https://www.linkedin.com/in/asif-karim-a1b100349/) | GitHub: [https://github.com/Asifkarim683](https://github.com/Asifkarim683) | Certifications: [https://drive.google.com/drive/folders/1PObzilRz2YIutB7J6mgMuFSFgKsYQCJG?usp=sharing](https://drive.google.com/drive/folders/1PObzilRz2YIutB7J6mgMuFSFgKsYQCJG?usp=sharing)
+- Email: [Asifkarim683@gmail.com](mailto:Asifkarim683@gmail.com) | LinkedIn: [https://www.linkedin.com/in/asif-karim-a1b100349/](https://www.linkedin.com/in/asifkarim683/) | GitHub: [https://github.com/Asifkarim683](https://github.com/Asifkarim683) | Certifications: [https://drive.google.com/drive/folders/1PObzilRz2YIutB7J6mgMuFSFgKsYQCJG?usp=sharing](https://drive.google.com/drive/folders/1PObzilRz2YIutB7J6mgMuFSFgKsYQCJG?usp=sharing)
